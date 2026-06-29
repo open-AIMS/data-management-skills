@@ -1,0 +1,10 @@
+# Disposable workspace temp files
+scratch/
+
+# Local PID caches (regenerated per install, not published)
+.github/skills/*/cache/*
+!.github/skills/*/cache/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
